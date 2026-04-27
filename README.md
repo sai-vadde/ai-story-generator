@@ -80,3 +80,9 @@ The program then retrieves matching fairy-tale excerpts and generates a short st
 - save generated stories to files
 - add a simple web UI
 - support different datasets and story styles
+
+## License
+
+This project is licensed under the Apache License 2.0.
+
+Copyright 2026 Vadde Sai Hrushikesh
