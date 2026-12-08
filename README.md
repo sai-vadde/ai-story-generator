@@ -86,3 +86,5 @@ The program then retrieves matching fairy-tale excerpts and generates a short st
 This project is licensed under the Apache License 2.0.
 
 Copyright 2026 Vadde Sai Hrushikesh
+
+Built by Hrushikesh Vadde · [LinkedIn](https://www.linkedin.com/in/vadde-sai-hrushikesh/)
